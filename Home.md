@@ -10,7 +10,7 @@ _Goal of this repository is to create a working solutions for the problems poste
 Python is an interpreted, high-level, general-purpose programming language  
 * String Handling  
 * Inheritance  
-### 2. Logistic Regression 
+### 2. Logistic Regressions 
 In machine learning and statistics, classification is a supervised learning approach in which the computer program learns from the data input given to it and then uses this learning to classify new observation.  
 * Naïve Bayes  
 * SVM  
