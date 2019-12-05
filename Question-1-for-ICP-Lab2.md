@@ -14,6 +14,6 @@
 ## 2. Model Loss vs Epoch Graph
 ![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_1_Linear_Regression_Loss_epoch.png)
 
-## 3. Loss, Learning Rate
+## 3. Epochs
 ![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_1_loss_accuracy.png)
 
