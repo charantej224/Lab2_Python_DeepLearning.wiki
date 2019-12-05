@@ -5,3 +5,22 @@
   3. Change three hyperparameters and report how the accuracy changes
 
 ***_Logistic regression_**: for understanding the difference between Linear Regression and Logistic Regression refer to this link: https://stackoverflow.com/questions/12146914/what-is-the-difference-between-linear-regression-and-logistic-regression
+
+## 1. Logistic Regression Source Code
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_2_Logistic_Reg_SourceCode.png)
+
+## 2. Logistic Regression Model Loss vs Epoch
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_2_Logistic_Reg_Loss_Epoch.png)
+
+## 3. Logistic Regression Accuracy
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_2_Logistic_Reg_Accuracy.png)
+
+## 4. Logistic Tuned Regression Source Code
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_2_Logic_Reg_Tuned_Soruce_code.png)
+
+## 5. Logistic Tuned Regression Model Loss vs Epoch
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_2_Logic_Reg_Tuned_Loss_Epoch.png)
+
+
+## 6. Logistic Tuned Regression Accuracy
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_2_Logic_Reg_Tuned_Accuracy.png)
