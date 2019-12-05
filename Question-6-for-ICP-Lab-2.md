@@ -1,1 +1,2 @@
-dfsdf
+# Problem Statement:(CNN vs LSTM)
+### Compare the results of CNN and LSTM models, for the text classification and describe, which model is best for the text classification based on your results. Tune the hyperparameters to attain good accuracy and show the results.
