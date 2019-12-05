@@ -6,3 +6,8 @@
 ![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_7_Encoding_Source_Code.png)
 
 ### 2. Auto Encoder(Result)
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_7_AutoEncoder_Result.png)
+
+
+### 3. Auto Encoder(Epochs)
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_7_AutoEncoder_Epochs.png)
