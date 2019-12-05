@@ -26,8 +26,11 @@ Natural language processing (NLP) is a subfield of linguistics, computer science
 ### 5. CNN (Text Classification using LSTM) 
 exploratory data analysis (EDA) is an approach to analyzing data sets to summarize their main characteristics, often with visual methods. A statistical model can be used or not, but primarily EDA is for seeing what the data can tell us beyond the formal modeling or hypothesis testing task
 
-### 6. WebScrapping
+### 6. CNN vs LSTM
 Web scraping is an automated method used to extract large amounts of data from websites. The data on the websites are unstructured. Web scraping helps collect these unstructured data and store it in a structured form.
+
+### 7. Autoencoders
+
 
 ### Installation Requirements:
 1. Conda
@@ -36,4 +39,4 @@ Web scraping is an automated method used to extract large amounts of data from w
 
 ### References:
 1. https://www.wikipedia.org
-2. in class programming modules.
+2. In Class Programming modules.
