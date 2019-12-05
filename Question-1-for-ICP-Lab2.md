@@ -17,3 +17,11 @@
 ## 3. Epochs
 ![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_1_loss_accuracy.png)
 
+## 4. Source Code for LinearRegressionTuned
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_1_Linear_Regression_Tuned_SourceCode.png)
+
+## 5. Model Loss vs Epoch Graph LinearRegressionTuned
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_1_Linear_Regression_Tuned_Loss_epoch.png)
+
+## 6. Epochs for LinearRegressionTuned
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_1_Linear_Regression_Tuned_epochs.png)
