@@ -9,3 +9,12 @@
 
 ### 3. Sentiment CNN (Loss vs Epochs)
 ![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_6_Sentiment_CNN_Tuned_Loss_Epochs.png)
+
+### 4. Sentiment LSTM (Source Code)
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_6_Sentiment_CNN_Tuned_LSTM_SourceCode.png)
+
+### 5. Sentiment LSTM (Loss vs Epoch)
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_6_Sentiment_CNN_LSTM_Loss_epoch.png)
+
+### 6. Sentiment LSTM (Accuracy)
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_6_Sentiment_CNN_LSTM_Accuracyy.png)
