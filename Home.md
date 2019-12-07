@@ -27,9 +27,8 @@ _Goal of this repository is to create a working solutions for the problems poste
    1. https://www.kaggle.com/slothkong/10-monkey-species
    2. https://www.kaggle.com/prasunroy/natural-images
 ### 4. CNN(Text classification)
-Natural language processing (NLP) is a subfield of linguistics, computer science, information engineering, and artificial intelligence concerned with the interactions between computers and human (natural) languages, in particular how to program computers to process and analyze large amounts of natural language data.
-* lemmatization   
-* Trigams  
+### Implement the text classification with CNN model on the following movie reviews dataset 
+https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data.
 ### 5. CNN (Text Classification using LSTM) 
 exploratory data analysis (EDA) is an approach to analyzing data sets to summarize their main characteristics, often with visual methods. A statistical model can be used or not, but primarily EDA is for seeing what the data can tell us beyond the formal modeling or hypothesis testing task
 
