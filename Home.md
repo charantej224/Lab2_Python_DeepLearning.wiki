@@ -23,9 +23,9 @@ _Goal of this repository is to create a working solutions for the problems poste
 
 ***_Logistic regression_**: for understanding the difference between Linear Regression and Logistic Regression refer to this link: https://stackoverflow.com/questions/12146914/what-is-the-difference-between-linear-regression-and-logistic-regression
 ### 3. CNN(Image Classification)
-Regression models are used to predict a continuous value. Predicting prices of a house given the features of house like size, price etc is one of the common examples of Regression. It is a supervised technique.  
-* K Means Clusteing  
-* Multiple Linear Regression  
+### Implement the image classification with CNN model on anyone of the following datasets 
+   1. https://www.kaggle.com/slothkong/10-monkey-species
+   2. https://www.kaggle.com/prasunroy/natural-images
 ### 4. CNN(Text classification)
 Natural language processing (NLP) is a subfield of linguistics, computer science, information engineering, and artificial intelligence concerned with the interactions between computers and human (natural) languages, in particular how to program computers to process and analyze large amounts of natural language data.
 * lemmatization   
