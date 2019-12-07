@@ -16,10 +16,12 @@ _Goal of this repository is to create a working solutions for the problems poste
     3. optimizer    
     4. activation function 
 ### 2. Logistic Regressions 
-In machine learning and statistics, classification is a supervised learning approach in which the computer program learns from the data input given to it and then uses this learning to classify new observation.  
-* Naïve Bayes  
-* SVM  
-* KNN  
+### Implement ***_Logistic Regression_** on following dataset https://www.kaggle.com/ronitf/heart-disease-uci.
+  1. Normalize the data before feeding it to the model
+  2. Show the Loss on TensorBoard
+  3. Change three hyperparameters and report how the accuracy changes
+
+***_Logistic regression_**: for understanding the difference between Linear Regression and Logistic Regression refer to this link: https://stackoverflow.com/questions/12146914/what-is-the-difference-between-linear-regression-and-logistic-regression
 ### 3. CNN(Image Classification)
 Regression models are used to predict a continuous value. Predicting prices of a house given the features of house like size, price etc is one of the common examples of Regression. It is a supervised technique.  
 * K Means Clusteing  
