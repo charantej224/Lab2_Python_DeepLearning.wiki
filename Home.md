@@ -7,9 +7,14 @@
 
 _Goal of this repository is to create a working solutions for the problems posted in Lab2. The topics covered as part of this repository would be as follows_  
 ### 1. Linear Regressions 
-Python is an interpreted, high-level, general-purpose programming language  
-* String Handling  
-* Inheritance  
+# Problem Statement:(Linear Regression)
+### Build a Sequential model using Keras to implement Linear Regression with any data set of your choice except the datasets being discussed in the class or used before.
+1. Show the graph on TensorBoard 
+2. Plot the loss and then change the below parameter and report your view on how the result changes in each case
+    1. learning rate   
+    2. batch size    
+    3. optimizer    
+    4. activation function 
 ### 2. Logistic Regressions 
 In machine learning and statistics, classification is a supervised learning approach in which the computer program learns from the data input given to it and then uses this learning to classify new observation.  
 * Naïve Bayes  
