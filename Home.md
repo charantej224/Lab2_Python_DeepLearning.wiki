@@ -34,7 +34,7 @@ https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data.
 https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data
 
 ### 6. CNN vs LSTM
-Web scraping is an automated method used to extract large amounts of data from websites. The data on the websites are unstructured. Web scraping helps collect these unstructured data and store it in a structured form.
+### Compare the results of CNN and LSTM models, for the text classification and describe, which model is best for the text classification based on your results. Tune the hyperparameters to attain good accuracy and show the results.
 
 ### 7. Autoencoders
 
