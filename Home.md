@@ -37,7 +37,7 @@ https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data
 ### Compare the results of CNN and LSTM models, for the text classification and describe, which model is best for the text classification based on your results. Tune the hyperparameters to attain good accuracy and show the results.
 
 ### 7. Autoencoders
-
+### Apply Autoencoders on MNIST dataset and show the encoding and decoding on a particular image. Make sure you document each and every line of the code.
 
 ### Installation Requirements:
 1. Conda
