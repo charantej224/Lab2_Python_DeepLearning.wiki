@@ -7,7 +7,7 @@
 
 _Goal of this repository is to create a working solutions for the problems posted in Lab2. The topics covered as part of this repository would be as follows_  
 ### 1. Linear Regressions 
-# Problem Statement:(Linear Regression)
+
 ### Build a Sequential model using Keras to implement Linear Regression with any data set of your choice except the datasets being discussed in the class or used before.
 1. Show the graph on TensorBoard 
 2. Plot the loss and then change the below parameter and report your view on how the result changes in each case
