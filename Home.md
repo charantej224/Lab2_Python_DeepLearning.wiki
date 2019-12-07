@@ -30,7 +30,8 @@ _Goal of this repository is to create a working solutions for the problems poste
 ### Implement the text classification with CNN model on the following movie reviews dataset 
 https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data.
 ### 5. CNN (Text Classification using LSTM) 
-exploratory data analysis (EDA) is an approach to analyzing data sets to summarize their main characteristics, often with visual methods. A statistical model can be used or not, but primarily EDA is for seeing what the data can tell us beyond the formal modeling or hypothesis testing task
+### Implement the text classification with LSTM model on the following movie reviews dataset.
+https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data
 
 ### 6. CNN vs LSTM
 Web scraping is an automated method used to extract large amounts of data from websites. The data on the websites are unstructured. Web scraping helps collect these unstructured data and store it in a structured form.
