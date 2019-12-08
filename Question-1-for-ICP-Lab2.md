@@ -25,3 +25,9 @@
 
 ## 6. Epochs for LinearRegressionTuned
 ![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_1_Linear_Regression_Tuned_epochs.png)
+
+## 7. Linear Regression Loss 
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q1_TensorBoard_Linear_Regresssion.PNG)
+
+## 8. Linear Regression Tuned Loss 
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q1_TensorBoard_Tuned_Linear_Regresssion.PNG)
