@@ -11,3 +11,6 @@
 
 ### 3. Auto Encoder(Epochs)
 ![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_7_AutoEncoder_Epochs.png)
+
+###4. TensorBoard Auto Encoder(Loss)
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_7_Autoencoder.PNG)
