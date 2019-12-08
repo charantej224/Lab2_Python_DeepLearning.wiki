@@ -24,3 +24,8 @@
 
 ## 6. Logistic Tuned Regression Accuracy
 ![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q_2_Logic_Reg_Tuned_Accuracy.png)
+
+## 7. Tensor Board Logistic  Regression Loss
+![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q2_TensorBoard_Logistic_Regression.PNG)
+
+## 8![](https://github.com/charantej224/Lab2_Python_DeepLearning/blob/master/apps/Figures/Q2_TensorBoard_Tuned_Logistic_Regression.PNG). Tensor Board Logistic Tuned Regression Loss
